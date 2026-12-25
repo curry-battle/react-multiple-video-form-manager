@@ -3,7 +3,7 @@
 	"private": true,
 	"license": "MIT",
 	"type": "module",
-	"packageManager": "pnpm@11.8.0",
+	"packageManager": "pnpm@11.29.1",
 	"scripts": {
 		"build": "pnpm --filter @curry-battle/react-multiple-video-form-manager run build",
 		"test": "pnpm --filter @curry-battle/react-multiple-video-form-manager run test",
